@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="KONGO GALA — Célébrer l'excellence, révéler les talents et honorer la créativité congolaise.">
+  <title>KONGO GALA | Célébrer l'excellence</title>
+
+  <style>
+    :root {
+      --black: #080808;
+      --dark: #111111;
+      --gold: #d6b36a;
+      --white: #ffffff;
+      --red: #fb0000;
+      --blue: #0057b8;
+      --muted: #b8b8b8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .top-line {
+      height: 4px;
+      background: linear-gradient(
+        to right,
+        var(--blue) 0 33.33%,
+        var(--red) 33.33% 66.66%,
+        var(--gold) 66.66% 100%
+      );
+    }
+
+    header {
+      min-height: 82px;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #292929;
+      background: rgba(8, 8, 8, 0.96);
+    }
+
+    .brand {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      letter-spacing: 4px;
+      font-weight: bold;
+      color: var(--gold);
+    }
+
+    .brand span {
+      display: block;
+      font-family: Arial, sans-serif;
+      font-size: 9px;
+      letter-spacing: 5px;
+      color: var(--white);
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      font-size: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      min-height: 590px;
+      padding: 100px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at center, #302719 0%, #15120d 35%, #080808 75%);
+      border-bottom: 1px solid #292929;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 5px;
+      font-size: 11px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 8vw, 88px);
+      font-weight: normal;
+      letter-spacing: 5px;
+      line-height: 1.1;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 620px;
+      color: #d0d0d0;
+      font-size: 16px;
+      margin-bottom: 35px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 14px 28px;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+
+    section {
+      padding: 90px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title small {
+      color: var(--gold);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 10px;
+    }
+
+    .section-title h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: clamp(30px, 5vw, 46px);
+      margin-top: 12px;
+    }
+
+    .about {
+      background: var(--dark);
+    }
+
+    .about-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .about-content p + p {
+      margin-top: 18px;
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 55px;
+    }
+
+    .value {
+      border: 1px solid #38332a;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .value h3 {
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: 22px;
+      font-weight: normal;
+      margin-bottom: 12px;
+    }
+
+    .value p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .contact {
+      text-align: center;
+      background: #0d0d0d;
+    }
+
+    .contact p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 28px;
+    }
+
+    footer {
+      padding: 28px 7%;
+      text-align: center;
+      border-top: 1px solid #292929;
+      color: #999;
+      font-size: 11px;
+      letter-spacing: 1px;
+    }
+
+    footer strong {
+      color: var(--gold);
+      font-weight: normal;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 10px;
+      }
+
+      .hero {
+        min-height: 520px;
+        padding: 75px 6%;
+      }
+
+      .hero p {
+        font-size: 14px;
+      }
+
+      section {
+        padding: 70px 7%;
+      }
+
+      .values {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-line"></div>
+
+  <header>
+    <a href="#accueil" class="brand">
+      KONGO GALA
+      <span>EXCELLENCE • PRESTIGE</span>
+    </a>
+
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="eyebrow">La célébration de l'excellence congolaise</div>
+
+      <h1>KONGO <span>GALA</span></h1>
+
+      <p>
+        Une célébration du talent, de la créativité et de l'excellence.
+        Une scène dédiée à celles et ceux qui font rayonner la République
+        démocratique du Congo.
+      </p>
+
+      <a href="#apropos" class="button">Découvrir KONGO GALA</a>
+    </section>
+
+    <section class="about" id="apropos">
+      <div class="section-title">
+        <small>Notre vision</small>
+        <h2>À propos de KONGO GALA</h2>
+      </div>
+
+      <div class="about-content">
+        <p>
+          KONGO GALA est un projet de célébration et de reconnaissance
+          qui ambitionne de mettre en lumière les talents, les parcours
+          et les contributions qui participent au rayonnement congolais.
+        </p>
+
+        <p>
+          À travers une cérémonie prestigieuse, notre ambition est de
+          créer une plateforme de référence, portée par l'excellence,
+          l'exigence et la fierté de notre identité.
+        </p>
+
+        <div class="values">
+          <div class="value">
+            <h3>Excellence</h3>
+            <p>Reconnaître le mérite et valoriser les réalisations remarquables.</p>
+          </div>
+
+          <div class="value">
+            <h3>Créativité</h3>
+            <p>Mettre en lumière les talents et les expressions artistiques.</p>
+          </div>
+
+          <div class="value">
+            <h3>Héritage</h3>
+            <p>Faire rayonner l'identité et la richesse du patrimoine congolais.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-title">
+        <small>Construisons ensemble</small>
+        <h2>Contact & Partenariat</h2>
+      </div>
+
+      <p>
+        Vous souhaitez soutenir KONGO GALA, devenir partenaire ou
+        échanger avec notre équipe ? Nous serons heureux d'étudier
+        votre proposition.
+      </p>
+
+      <p>Les coordonnées officielles seront communiquées prochainement.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 <strong>KONGO GALA</strong> — Tous droits réservés.
+    <br>
+    Excellence • Prestige • Fierté congolaise
+  </footer>
+</body>
+</html>
